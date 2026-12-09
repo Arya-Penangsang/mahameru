@@ -1,0 +1,48 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Database dump & SQLite
+*.sql
+*.sqlite
+/database/*.sql
+/database/*.sqlite
+
+# Berkas foto arsip & upload media besar (Dikecualikan agar tidak terunggah ke GitHub)
+/uploads-missing/
+/public/assets/uploads/*
+!/public/assets/uploads/.gitkeep
+!/public/assets/uploads/.htaccess
+/public/uploads
+
+# Berkas catatan lokal pengujian keamanan
+/hasil_temuan.md
+
+# AI / Agent guidelines (Disimpan di konfigurasi lokal)
+.agents/
+AGENTS.md
+CLAUDE.md

@@ -1,0 +1,23 @@
+# ==============================================================================
+# BLUE TEAM DEFENSIVE SANDBOXING: UPLOAD DIRECTORY EXECUTION RESTRICTION
+# ==============================================================================
+
+# 1. Larang eksekusi semua skrip berbasis server-side execution
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phar|inc|cgi|pl|py|sh|bash|exe|bat|cmd)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# 2. Matikan PHP Engine pada webserver Apache
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# 3. Cegah penjelajahan direktori (Directory Browsing)
+Options -Indexes
